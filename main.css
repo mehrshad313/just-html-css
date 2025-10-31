@@ -1,0 +1,139 @@
+@font-face {
+    font-family: ubuntu;
+    src: url(Ubuntu-Regular.ttf);
+}
+
+body {
+    margin: 0px 40px 0px 40px;
+    font-family: ubuntu;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 50px;
+}
+
+p {
+    text-align: justify;
+}
+
+span {
+    color: rgb(236, 40, 40);
+}
+
+.row {
+    background-color: rgba(209, 222, 208, 0.21);
+    display: flex;
+    align-items: flex-start;
+    border: 1px solid gray;
+}
+
+.rcol,
+.mcol,
+.lcol {
+    width: 32%;
+    height: 500px;
+    display: inline-block;
+
+}
+
+.lcol h4 {
+    font-size: 32px;
+}
+
+.links a {
+    display: block;
+    text-decoration: none;
+    color: rgb(216, 39, 39);
+    border-bottom: 1px dashed rgb(58, 54, 54);
+    padding: 5px 0;
+    box-sizing: border-box;
+}
+
+.lcol {
+    text-align: center;
+    margin: 5px;
+
+}
+
+.mcol {
+    text-align: center;
+    margin: 10px;
+    padding-bottom: 200px;
+
+}
+
+.mcol h4 {
+    margin-bottom: 15px;
+    font-size: 32px;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.musics {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.music-item {
+    text-align: center;
+}
+
+.music-item img {
+    display: block;
+    width: 100px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.music-item img:hover {
+    width: 125px;
+}
+
+.rcol h4 {
+    font-size: 32px;
+}
+
+.rcol {
+    text-align: center;
+    margin-top: 12px;
+}
+
+.mailbox {
+    background-color: rgb(228, 223, 216);
+    box-sizing: border-box;
+}
+
+.mailbox h4 {
+    margin: 20px;
+    padding: 20px;
+}
+
+#mailholder {
+    width: 270px;
+    height: 35px;
+    margin-bottom: 20px;
+
+}
+
+#submit-b {
+    padding: 5px;
+    width: 260px;
+    margin-bottom: 15px;
+    height: 35px;
+    color: rgb(0, 0, 0);
+    background: red;
+    font-size: 20px;
+}
+
+#footer {
+    text-align: center;
+    height: 200px;
+    margin-top: 90px;
+    font-size: 14px;
+}
